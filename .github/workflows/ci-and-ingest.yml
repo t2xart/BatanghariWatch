@@ -1,0 +1,57 @@
+name: BatanghariWatch CI & Open Data Ingestion
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    # Tarik data NASA FIRMS + Open-Meteo setiap 3 jam (WIB)
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+
+jobs:
+  backend-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install backend dependencies
+        run: pip install -r services/api/requirements.txt
+      - name: Run pytest
+        working-directory: services/api
+        run: pytest -v
+
+  frontend-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: apps/web/package-lock.json
+      - name: Install and build Next.js PWA
+        working-directory: apps/web
+        run: |
+          npm ci || npm install
+          npm run build
+
+  open-data-ingest:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pipeline dependencies
+        run: pip install -r pipelines/geospatial/requirements.txt
+      - name: Fetch Open-Meteo Jambi rainfall & wind
+        run: python pipelines/geospatial/ingest_weather.py --output services/api/data/live_weather.json
+      - name: Fetch NASA FIRMS hotspots (if MAP_KEY configured)
+        env:
+          NASA_FIRMS_MAP_KEY: ${{ secrets.NASA_FIRMS_MAP_KEY }}
+        run: python pipelines/geospatial/ingest_firms.py --output services/api/data/live_hotspots.json

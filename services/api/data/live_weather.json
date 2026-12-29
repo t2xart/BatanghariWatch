@@ -1,0 +1,138 @@
+{
+  "generated_at": "2026-12-29T05:24:54.092909+00:00",
+  "source": "Open-Meteo Weather API",
+  "stations": [
+    {
+      "regency_code": "1501",
+      "regency_name": "Kabupaten Kerinci",
+      "sub_watershed": "Hulu Batang Merangin / Danau Kerinci",
+      "rain_24h_mm": 18.4,
+      "rain_72h_mm": 105.8,
+      "risk_level": "waspada",
+      "wind_speed_kmh": 3.2,
+      "wind_direction_deg": 34.0,
+      "data_source": "Open-Meteo API (Asia/Jakarta)",
+      "observed_at": "2026-12-29T05:24:52.293180+00:00"
+    },
+    {
+      "regency_code": "1572",
+      "regency_name": "Kota Sungai Penuh",
+      "sub_watershed": "Hulu Danau Kerinci / Batang Merao",
+      "rain_24h_mm": 21.5,
+      "rain_72h_mm": 103.6,
+      "risk_level": "waspada",
+      "wind_speed_kmh": 2.3,
+      "wind_direction_deg": 86.0,
+      "data_source": "Open-Meteo API (Asia/Jakarta)",
+      "observed_at": "2026-12-29T05:24:52.470829+00:00"
+    },
+    {
+      "regency_code": "1502",
+      "regency_name": "Kabupaten Merangin",
+      "sub_watershed": "Sub-DAS Batang Merangin",
+      "rain_24h_mm": 10.1,
+      "rain_72h_mm": 55.9,
+      "risk_level": "normal",
+      "wind_speed_kmh": 3.1,
+      "wind_direction_deg": 310.0,
+      "data_source": "Open-Meteo API (Asia/Jakarta)",
+      "observed_at": "2026-12-29T05:24:52.648384+00:00"
+    },
+    {
+      "regency_code": "1503",
+      "regency_name": "Kabupaten Sarolangun",
+      "sub_watershed": "Sub-DAS Batang Tembesi",
+      "rain_24h_mm": 23.0,
+      "rain_72h_mm": 69.0,
+      "risk_level": "normal",
+      "wind_speed_kmh": 3.8,
+      "wind_direction_deg": 311.0,
+      "data_source": "Open-Meteo API (Asia/Jakarta)",
+      "observed_at": "2026-12-29T05:24:52.826717+00:00"
+    },
+    {
+      "regency_code": "1509",
+      "regency_name": "Kabupaten Bungo",
+      "sub_watershed": "Sub-DAS Batang Bungo",
+      "rain_24h_mm": 10.4,
+      "rain_72h_mm": 68.1,
+      "risk_level": "normal",
+      "wind_speed_kmh": 8.1,
+      "wind_direction_deg": 295.0,
+      "data_source": "Open-Meteo API (Asia/Jakarta)",
+      "observed_at": "2026-12-29T05:24:53.013509+00:00"
+    },
+    {
+      "regency_code": "1508",
+      "regency_name": "Kabupaten Tebo",
+      "sub_watershed": "Sub-DAS Batang Tebo",
+      "rain_24h_mm": 7.4,
+      "rain_72h_mm": 59.0,
+      "risk_level": "normal",
+      "wind_speed_kmh": 9.8,
+      "wind_direction_deg": 296.0,
+      "data_source": "Open-Meteo API (Asia/Jakarta)",
+      "observed_at": "2026-12-29T05:24:53.193447+00:00"
+    },
+    {
+      "regency_code": "1504",
+      "regency_name": "Kabupaten Batanghari",
+      "sub_watershed": "DAS Batanghari Tengah",
+      "rain_24h_mm": 2.4,
+      "rain_72h_mm": 41.7,
+      "risk_level": "normal",
+      "wind_speed_kmh": 8.5,
+      "wind_direction_deg": 297.0,
+      "data_source": "Open-Meteo API (Asia/Jakarta)",
+      "observed_at": "2026-12-29T05:24:53.372696+00:00"
+    },
+    {
+      "regency_code": "1505",
+      "regency_name": "Kabupaten Muaro Jambi",
+      "sub_watershed": "DAS Batanghari Hilir & KHG Sungai Gelam",
+      "rain_24h_mm": 11.9,
+      "rain_72h_mm": 58.0,
+      "risk_level": "normal",
+      "wind_speed_kmh": 7.3,
+      "wind_direction_deg": 310.0,
+      "data_source": "Open-Meteo API (Asia/Jakarta)",
+      "observed_at": "2026-12-29T05:24:53.558067+00:00"
+    },
+    {
+      "regency_code": "1571",
+      "regency_name": "Kota Jambi",
+      "sub_watershed": "DAS Batanghari Hilir Perkotaan",
+      "rain_24h_mm": 12.6,
+      "rain_72h_mm": 53.8,
+      "risk_level": "normal",
+      "wind_speed_kmh": 6.7,
+      "wind_direction_deg": 290.0,
+      "data_source": "Open-Meteo API (Asia/Jakarta)",
+      "observed_at": "2026-12-29T05:24:53.735734+00:00"
+    },
+    {
+      "regency_code": "1507",
+      "regency_name": "Kabupaten Tanjung Jabung Barat",
+      "sub_watershed": "Sub-DAS Pengabuan & KHG Gambut Barat",
+      "rain_24h_mm": 3.1,
+      "rain_72h_mm": 34.4,
+      "risk_level": "normal",
+      "wind_speed_kmh": 6.3,
+      "wind_direction_deg": 305.0,
+      "data_source": "Open-Meteo API (Asia/Jakarta)",
+      "observed_at": "2026-12-29T05:24:53.915128+00:00"
+    },
+    {
+      "regency_code": "1506",
+      "regency_name": "Kabupaten Tanjung Jabung Timur",
+      "sub_watershed": "KHG Gambut Berbak-Sadu & Hilir Batanghari",
+      "rain_24h_mm": 19.9,
+      "rain_72h_mm": 56.8,
+      "risk_level": "normal",
+      "wind_speed_kmh": 7.3,
+      "wind_direction_deg": 314.0,
+      "data_source": "Open-Meteo API (Asia/Jakarta)",
+      "observed_at": "2026-12-29T05:24:54.092909+00:00"
+    }
+  ]
+}

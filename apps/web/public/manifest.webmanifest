@@ -1,0 +1,10 @@
+{
+  "name": "BatanghariWatch — Provinsi Jambi",
+  "short_name": "BatanghariWatch",
+  "description": "Portal open-source pemantauan cuaca, kualitas udara ISPU, debit DAS Batanghari, karhutla gambut, dan kekeruhan sungai di 11 kabupaten/kota Provinsi Jambi.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f9f8",
+  "theme_color": "#0f766e",
+  "lang": "id"
+}
