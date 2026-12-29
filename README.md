@@ -10,6 +10,21 @@
 
 **🌐 Live:** [batanghari-watch.vercel.app](https://batanghari-watch.vercel.app) — portal publik, tanpa login, dapat dibuka dari HP maupun laptop.
 
+## Tampilan Website
+
+![Beranda BatanghariWatch](docs/batanghariwatch-beranda.png)
+
+Beranda [batanghari-watch.vercel.app](https://batanghari-watch.vercel.app) menampilkan kondisi Provinsi Jambi secara real-time (contoh tangkapan 29 Desember 2026 pukul 16.35 WIB):
+
+- **Kartu ringkasan 11 Kab/Kota** — Kualitas Udara ISPU Kota Jambi PM2.5 5,3 µg/m³ (Baik), Cuaca & Risiko Hujan 28,1°C hujan lokal sedang (2/11 wilayah Waspada+), Debit Puncak DAS GloFAS 743,73 m³/detik di Batang Merangin/Bangko (Meningkat), serta Gambut & Kekeruhan Air: 3 hotspot gambut dan 2 anomali NDTI.
+- **Pilih Cepat wilayah** — Seluruh Jambi, Kota Jambi, Kerinci, Tanjabtim, Muaro Jambi, Merangin, Bungo, dilengkapi deteksi lokasi GPS dan pemilih 11 kabupaten/kota.
+- **Indikator Public API (5 Live)** — status koneksi API publik internet yang memberi data langsung di browser warga, tanpa API key.
+
+![Peta Interaktif Multi-Bahaya](docs/batanghariwatch-peta.png)
+
+- **Peta Interaktif Multi-Bahaya** — basemap Esri Standar/Satelit/Topografi dengan layer Stasiun 11 Kab/Kota, Hotspot Gambut, Kekeruhan NDTI, dan Laporan Warga; klik titik stasiun untuk cuaca & ISPU, atau klik lokasi mana saja untuk memilih koordinat laporan.
+- **Kartu Inspektor Wilayah** — contoh Kota Jambi (DAS Batanghari Hilir Perkotaan, status NORMAL): suhu 28,1°C, kelembapan 86%, angin 8,3 km/jam dari utara, PM2.5 5,3, PM10 5,4, US AQI 40 (ISPU Baik).
+
 ---
 
 ## Mengapa BatanghariWatch?
