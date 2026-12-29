@@ -8,6 +8,8 @@
 
 *Open-Source Multi-Hazard Watershed, Air Quality, Peatland Fire & River Turbidity Civic Intelligence Platform for Jambi Province, Indonesia.*
 
+**🌐 Live:** [batanghari-watch.vercel.app](https://batanghari-watch.vercel.app) — portal publik, tanpa login, dapat dibuka dari HP maupun laptop.
+
 ---
 
 ## Mengapa BatanghariWatch?
